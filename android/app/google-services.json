@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "417909829667",
+    "project_id": "aaila-d72ac",
+    "storage_bucket": "aaila-d72ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417909829667:android:49b2e16c56674971c68196",
+        "android_client_info": {
+          "package_name": "com.aaila.np"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "417909829667-d20kkcpfcm0002cffkjrjqt16lveq79k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aaila.np",
+            "certificate_hash": "754ca6480a71175c1edabe71dd9f4e83929884ff"
+          }
+        },
+        {
+          "client_id": "417909829667-li00opm4s0h69a6e95ntlulnb4qn83l4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aaila.np",
+            "certificate_hash": "16c35024883642b75cd2ebf9e5e7f6e670dfc72e"
+          }
+        },
+        {
+          "client_id": "417909829667-n2nfi3uc70mduf9i8l2p1etgg6te920v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3Dnjf84hjSSjoMPtnP10ahvENKDs2-80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "417909829667-n2nfi3uc70mduf9i8l2p1etgg6te920v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "417909829667-s96s1rfp8hvttr5qjirdubrsetsi2oa8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aaila"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,172 @@
+{
+  "products": [
+    {
+      "name": "Arna (330ML)",
+      "price": "Rs 160.00",
+      "price_numeric": 160.00,
+      "original_price": "Rs 180.00",
+      "original_price_numeric": 180.00,
+      "discount_amount": 20.00,
+      "discount_percentage": 11.11,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/67599db1ab8831112241733926321_small.webp",
+      "product_url": "https://www.madiranp.com/product/arna-330ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6499"
+    },
+    {
+      "name": "Barasinghe Pilsner (330ML)",
+      "price": "Rs 180.00",
+      "price_numeric": 180.00,
+      "original_price": "Rs 225.00",
+      "original_price_numeric": 225.00,
+      "discount_amount": 45.00,
+      "discount_percentage": 20.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/67599b263b1311112241733925670_small.webp",
+      "product_url": "https://www.madiranp.com/product/barasinghe-pilsner-330ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6491"
+    },
+    {
+      "name": "Gorkha Strong (650ML)",
+      "price": "Rs 300.00",
+      "price_numeric": 300.00,
+      "original_price": "Rs 400.00",
+      "original_price_numeric": 400.00,
+      "discount_amount": 100.00,
+      "discount_percentage": 25.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e615f05980e1509241726354928_small.webp",
+      "product_url": "https://www.madiranp.com/product/gorkha-strong-650ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6137"
+    },
+    {
+      "name": "Tuborg Gold (650ML)",
+      "price": "Rs 400.00",
+      "price_numeric": 400.00,
+      "original_price": "Rs 435.00",
+      "original_price_numeric": 435.00,
+      "discount_amount": 35.00,
+      "discount_percentage": 8.05,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e6154c1c20a1509241726354764_small.webp",
+      "product_url": "https://www.madiranp.com/product/tuborg-gold-650ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6136"
+    },
+    {
+      "name": "Tuborg Gold Can (500ML)",
+      "price": "Rs 300.00",
+      "price_numeric": 300.00,
+      "original_price": "Rs 345.00",
+      "original_price_numeric": 345.00,
+      "discount_amount": 45.00,
+      "discount_percentage": 13.04,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e614c9de83d1509241726354633_small.webp",
+      "product_url": "https://www.madiranp.com/product/tuborg-gold-can-500ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6134"
+    },
+    {
+      "name": "Barasinghe Pilsner (650ML)",
+      "price": "Rs 360.00",
+      "price_numeric": 360.00,
+      "original_price": "Rs 410.00",
+      "original_price_numeric": 410.00,
+      "discount_amount": 50.00,
+      "discount_percentage": 12.20,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e614771465a1509241726354551_small.webp",
+      "product_url": "https://www.madiranp.com/product/barasinghe-pilsner-650ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6133"
+    },
+    {
+      "name": "Carlsberg Pilsner (650ML)",
+      "price": "Rs 460.00",
+      "price_numeric": 460.00,
+      "original_price": "Rs 480.00",
+      "original_price_numeric": 480.00,
+      "discount_amount": 20.00,
+      "discount_percentage": 4.17,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e613ec5a66e1509241726354412_small.webp",
+      "product_url": "https://www.madiranp.com/product/carlsberg-pilsner-650ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6132"
+    },
+    {
+      "name": "Gorkha Extra Strong 330ml",
+      "price": "Rs 170.00",
+      "price_numeric": 170.00,
+      "original_price": "Rs 185.00",
+      "original_price_numeric": 185.00,
+      "discount_amount": 15.00,
+      "discount_percentage": 8.11,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e61659bca2f1509241726355033_small.webp",
+      "product_url": "https://www.madiranp.com/product/gorkha-extra-strong-330ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6116"
+    }
+  ],
+  "summary": {
+    "total_products": 8,
+    "price_range": {
+      "min": 160.00,
+      "max": 460.00,
+      "currency": "Rs"
+    },
+    "original_price_range": {
+      "min": 180.00,
+      "max": 480.00,
+      "currency": "Rs"
+    },
+    "most_expensive": {
+      "name": "Carlsberg Pilsner (650ML)",
+      "price": "Rs 460.00"
+    },
+    "least_expensive": {
+      "name": "Arna (330ML)",
+      "price": "Rs 160.00"
+    },
+    "highest_discount": {
+      "name": "Gorkha Strong (650ML)",
+      "discount_percentage": 25.00,
+      "discount_amount": 100.00
+    },
+    "lowest_discount": {
+      "name": "Carlsberg Pilsner (650ML)",
+      "discount_percentage": 4.17,
+      "discount_amount": 20.00
+    },
+    "product_categories": {
+      "330ml_beers": [
+        "Arna (330ML)",
+        "Barasinghe Pilsner (330ML)",
+        "Gorkha Extra Strong 330ml"
+      ],
+      "500ml_beers": [
+        "Tuborg Gold Can (500ML)"
+      ],
+      "650ml_beers": [
+        "Gorkha Strong (650ML)",
+        "Tuborg Gold (650ML)",
+        "Barasinghe Pilsner (650ML)",
+        "Carlsberg Pilsner (650ML)"
+      ]
+    },
+    "brands": {
+      "Arna": ["Arna (330ML)"],
+      "Barasinghe": ["Barasinghe Pilsner (330ML)", "Barasinghe Pilsner (650ML)"],
+      "Gorkha": ["Gorkha Strong (650ML)", "Gorkha Extra Strong 330ml"],
+      "Tuborg": ["Tuborg Gold (650ML)", "Tuborg Gold Can (500ML)"],
+      "Carlsberg": ["Carlsberg Pilsner (650ML)"]
+    },
+    "total_savings": 330.00,
+    "average_discount_percentage": 13.21
+  }
+}

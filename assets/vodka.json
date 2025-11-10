@@ -1,0 +1,150 @@
+{
+  "products": [
+    {
+      "name": "8848 180ML",
+      "price": "Rs 600.00",
+      "price_numeric": 600.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/6759b4ab15d741112241733932203_small.webp",
+      "product_url": "https://www.madiranp.com/product/8848-180ml",
+      "rating": "0.00",
+      "reviews": 0,
+    "product_id": "6513"
+    },
+    {
+      "name": "Ruslan 375ML",
+      "price": "Rs 1,200.00",
+      "price_numeric": 1200.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/6759a2b3390da1112241733927603_small.webp",
+      "product_url": "https://www.madiranp.com/product/ruslan-375ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6504"
+    },
+    {
+      "name": "8848 375ML",
+      "price": "Rs 1,200.00",
+      "price_numeric": 1200.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/6759a28a1c4731112241733927562_small.webp",
+      "product_url": "https://www.madiranp.com/product/8848-375ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6503"
+    },
+    {
+      "name": "Highlander 375ML",
+      "price": "Rs 600.00",
+      "price_numeric": 600.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/12/6759a2550a4ba1112241733927509_small.webp",
+      "product_url": "https://www.madiranp.com/product/highlander-375ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6502"
+    },
+    {
+      "name": "Nude Vodka (750ML)",
+      "price": "Rs 2,320.00",
+      "price_numeric": 2320.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e9c489114441709241726596233_small.webp",
+      "product_url": "https://www.madiranp.com/product/nude-vodka-750ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6207"
+    },
+    {
+      "name": "Yeti Vodka",
+      "price": "Rs 610.00",
+      "price_numeric": 610.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e72b671c32d1609241726425959_small.webp",
+      "product_url": "https://www.madiranp.com/product/yeti-vodka",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6184",
+      "additional_images": [
+        "//drive.brodox.com/uploads/258/24/09/66e72b671724b1609241726425959_small.webp",
+        "//drive.brodox.com/uploads/258/24/09/66e72b67117551609241726425959_small.webp",
+        "//drive.brodox.com/uploads/258/24/09/66e72b2f244fb1609241726425903_small.webp"
+      ]
+    },
+    {
+      "name": "Seto Bagh Full (750ML)",
+      "price": "Rs 2,250.00",
+      "price_numeric": 2250.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e61c8c0a1a61509241726356620_small.webp",
+      "product_url": "https://www.madiranp.com/product/seto-bagh-full-750ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6151"
+    },
+    {
+      "name": "Highlander Half (375ML)",
+      "price": "Rs 590.00",
+      "price_numeric": 590.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e61c618ead81509241726356577_small.webp",
+      "product_url": "https://www.madiranp.com/product/highlander-half-375ml",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6150"
+    },
+    {
+      "name": "8848 Vodka",
+      "price": "Rs 600.00",
+      "price_numeric": 600.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e6e6ceeee481509241726408398_small.webp",
+      "product_url": "https://www.madiranp.com/product/8848-vodka",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6149",
+      "additional_images": [
+        "//drive.brodox.com/uploads/258/24/09/66e6e6ceea3331509241726408398_small.webp",
+        "//drive.brodox.com/uploads/258/24/09/66e6e6cee4fe21509241726408398_small.webp",
+        "//drive.brodox.com/uploads/258/24/09/66e61c251259b1509241726356517_small.webp"
+      ]
+    },
+    {
+      "name": "Ruslan Vodka",
+      "price": "Rs 585.00",
+      "price_numeric": 585.00,
+      "image_url": "//drive.brodox.com/uploads/258/24/09/66e7320aaad681609241726427658_small.webp",
+      "product_url": "https://www.madiranp.com/product/ruslan-vodka",
+      "rating": "0.00",
+      "reviews": 0,
+      "product_id": "6148",
+      "additional_images": [
+        "//drive.brodox.com/uploads/258/24/09/66e86cb63df681609241726508214_small.webp",
+        "//drive.brodox.com/uploads/258/24/09/66e7320aaf73b1609241726427658_small.webp"
+      ]
+    }
+  ],
+  "summary": {
+    "total_products": 10,
+    "price_range": {
+      "min": 585.00,
+      "max": 2320.00,
+      "currency": "Rs"
+    },
+    "most_expensive": {
+      "name": "Nude Vodka (750ML)",
+      "price": "Rs 2,320.00"
+    },
+    "least_expensive": {
+      "name": "Ruslan Vodka",
+      "price": "Rs 585.00"
+    },
+    "product_categories": {
+      "vodka": [
+        "Nude Vodka (750ML)",
+        "Yeti Vodka",
+        "8848 Vodka",
+        "Ruslan Vodka"
+      ],
+      "whiskey": [
+        "8848 180ML",
+        "Ruslan 375ML",
+        "8848 375ML",
+        "Highlander 375ML",
+        "Seto Bagh Full (750ML)",
+        "Highlander Half (375ML)"
+      ]
+    }
+  }
+}

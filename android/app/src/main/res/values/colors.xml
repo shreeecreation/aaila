@@ -1,0 +1,4 @@
+<resources>
+  <color name="notification_color">#25D366</color>  <!-- WhatsApp green or your theme -->
+	<color name="ic_launcher_background">#FFFFFF</color>
+</resources>
