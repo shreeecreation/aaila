@@ -148,6 +148,9 @@ class OrderCard extends StatelessWidget {
     final orderDate = order['orderDate'];
     final formattedDate = DateFormat('MMM dd, yyyy').format(orderDate);
     final formattedTime = DateFormat('hh:mm a').format(orderDate);
+    print(order);
+    print(firstItem);
+
 
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
@@ -203,7 +206,8 @@ class OrderCard extends StatelessWidget {
                     ClipRRect(
                       borderRadius: BorderRadius.circular(8),
                       child: Image.network(
-                        firstItem!['imageUrl'] ?? '',
+                           fixImageUrl(firstItem!['imageUrl'] ?? ''),
+
                         width: 60,
                         height: 60,
                         fit: BoxFit.cover,
@@ -410,6 +414,7 @@ class OrderDetailScreen extends StatelessWidget {
                       final qty = item['quantity'] ?? 1;
                       final price = item['price'] ?? 0;
                       final total = price * qty;
+                      print(item);
 
                       return Container(
                         margin: const EdgeInsets.only(bottom: 12),
@@ -427,7 +432,7 @@ class OrderDetailScreen extends StatelessWidget {
                             ClipRRect(
                               borderRadius: BorderRadius.circular(8),
                               child: Image.network(
-                                item['imageUrl'] ?? '',
+    fixImageUrl(item['imageUrl'] ?? ''),
                                 width: 80,
                                 height: 80,
                                 fit: BoxFit.cover,
@@ -639,4 +644,14 @@ class OrderDetailScreen extends StatelessWidget {
       ),
     );
   }
+}
+String fixImageUrl(String imageUrl) {
+  if (imageUrl.isEmpty) return '';
+  if (imageUrl.startsWith('http://') || imageUrl.startsWith('https://')) {
+    return imageUrl;
+  }
+  if (imageUrl.startsWith('//')) {
+    return 'https:$imageUrl';  // Adds https: to //domain.com
+  }
+  return 'https://$imageUrl';
 }

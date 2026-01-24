@@ -41,53 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAm-tZv0ji-d_DqRdZfKABFKJwt_tcvylI',
-    appId: '1:417909829667:web:085ef4c22c0f37bac68196',
-    messagingSenderId: '417909829667',
-    projectId: 'aaila-d72ac',
-    authDomain: 'aaila-d72ac.firebaseapp.com',
-    storageBucket: 'aaila-d72ac.firebasestorage.app',
-    measurementId: 'G-Z64N9L2ZKL',
+    apiKey: 'AIzaSyBJLoJrXsuIYIx0X6OKfAzOq3VyFJNHL3M',
+    appId: '1:481159671868:web:7bf7e292d4688f2e66d339',
+    messagingSenderId: '481159671868',
+    projectId: 'aaila2',
+    authDomain: 'aaila2.firebaseapp.com',
+    storageBucket: 'aaila2.firebasestorage.app',
+    measurementId: 'G-M5KWT665CY',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB3Dnjf84hjSSjoMPtnP10ahvENKDs2-80',
-    appId: '1:417909829667:android:49b2e16c56674971c68196',
-    messagingSenderId: '417909829667',
-    projectId: 'aaila-d72ac',
-    storageBucket: 'aaila-d72ac.firebasestorage.app',
+    apiKey: 'AIzaSyDEhW0CyQNEEYmcPeo_WOmz6bADxx8M5Nw',
+    appId: '1:481159671868:android:a3a7faf96bbd91e466d339',
+    messagingSenderId: '481159671868',
+    projectId: 'aaila2',
+    storageBucket: 'aaila2.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAPV-RruVXaojmr6aFpQzvbqYvhC2UAuMU',
-    appId: '1:417909829667:ios:8f7fea6dafd30465c68196',
-    messagingSenderId: '417909829667',
-    projectId: 'aaila-d72ac',
-    storageBucket: 'aaila-d72ac.firebasestorage.app',
-    androidClientId: '417909829667-t4og0hmsblgerrtgh0gtfvd2aa8f2o05.apps.googleusercontent.com',
-    iosClientId: '417909829667-s96s1rfp8hvttr5qjirdubrsetsi2oa8.apps.googleusercontent.com',
+    apiKey: 'AIzaSyDsHyVHkfhfIbQYKP4ZvVdh059oGKtZvVs',
+    appId: '1:481159671868:ios:0d49c3b735e60e5a66d339',
+    messagingSenderId: '481159671868',
+    projectId: 'aaila2',
+    storageBucket: 'aaila2.firebasestorage.app',
     iosBundleId: 'com.example.aaila',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyAPV-RruVXaojmr6aFpQzvbqYvhC2UAuMU',
-    appId: '1:417909829667:ios:8f7fea6dafd30465c68196',
-    messagingSenderId: '417909829667',
-    projectId: 'aaila-d72ac',
-    storageBucket: 'aaila-d72ac.firebasestorage.app',
-    androidClientId: '417909829667-t4og0hmsblgerrtgh0gtfvd2aa8f2o05.apps.googleusercontent.com',
-    iosClientId: '417909829667-s96s1rfp8hvttr5qjirdubrsetsi2oa8.apps.googleusercontent.com',
+    apiKey: 'AIzaSyDsHyVHkfhfIbQYKP4ZvVdh059oGKtZvVs',
+    appId: '1:481159671868:ios:0d49c3b735e60e5a66d339',
+    messagingSenderId: '481159671868',
+    projectId: 'aaila2',
+    storageBucket: 'aaila2.firebasestorage.app',
     iosBundleId: 'com.example.aaila',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAm-tZv0ji-d_DqRdZfKABFKJwt_tcvylI',
-    appId: '1:417909829667:web:5060c64e4abbe06bc68196',
-    messagingSenderId: '417909829667',
-    projectId: 'aaila-d72ac',
-    authDomain: 'aaila-d72ac.firebaseapp.com',
-    storageBucket: 'aaila-d72ac.firebasestorage.app',
-    measurementId: 'G-CN7YJY6W9Y',
+    apiKey: 'AIzaSyBJLoJrXsuIYIx0X6OKfAzOq3VyFJNHL3M',
+    appId: '1:481159671868:web:adbd0ce1e13c6f3c66d339',
+    messagingSenderId: '481159671868',
+    projectId: 'aaila2',
+    authDomain: 'aaila2.firebaseapp.com',
+    storageBucket: 'aaila2.firebasestorage.app',
+    measurementId: 'G-YGB32KQKK7',
   );
 
 }

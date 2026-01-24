@@ -28,6 +28,7 @@ class OrderHistoryService {
               'totalAmount': data['totalAmount'] ?? 0.0,
               'items': data['items'] as List<dynamic>? ?? [],
               'status': data['status'] ?? 'Unknown',
+
             };
           }).toList(),
         );

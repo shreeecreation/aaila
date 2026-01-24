@@ -750,10 +750,10 @@ class _ProductDetailsBottomSheetState
           label: 'VIEW CART',
           textColor: Colors.white,
           onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(builder: (context) => CartScreen()),
-            );
+            // Navigator.push(
+            //   context,
+            //   MaterialPageRoute(builder: (context) => CartScreen()),
+            // );
           },
         ),
       ),

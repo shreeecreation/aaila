@@ -1,5 +1,6 @@
 import 'package:aaila/config/app_colors.dart';
 import 'package:aaila/core/services/order_history_service.dart';
+import 'package:aaila/features/home/controller/notification_service.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -68,10 +69,18 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
           totalAmount: cartTotal,
           items: cartItems,
         );
+            await NotificationService().sendWhatsAppOrderNotification(
+      title: 'Thank you for ordering !',
+      message: 'You order is pending ',
+      phoneNumber: _phoneController.text,
+      orderId: '',
+    );
+
         await _launchWhatsApp(orderMessage).then((v) {
           CartService().clearCart();
           Navigator.pop(context);
         });
+
         // Launch WhatsApp
       } catch (e) {
         _showSnackBar('Error processing order: $e', Colors.red);

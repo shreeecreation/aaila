@@ -1,4 +1,5 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
@@ -6,6 +7,9 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 class NotificationService {
   static final FlutterLocalNotificationsPlugin _localNotifications =
       FlutterLocalNotificationsPlugin();
+
+  final FirebaseAuth _auth = FirebaseAuth.instance;
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
 
   // Initialize FCM and local notifications
   Future<void> initialize() async {
@@ -121,8 +125,13 @@ class NotificationService {
   }
 
   // Fetch global notifications from Firestore (unchanged)
-  Stream<List<Map<String, dynamic>>> getNotifications() {
-    return FirebaseFirestore.instance
+ Stream<List<Map<String, dynamic>>> getNotifications() {
+    final User? currentUser = _auth.currentUser;
+    if (currentUser == null) return Stream.value([]);
+
+    return _firestore
+        .collection('users')
+        .doc(currentUser.uid)
         .collection('notifications')
         .orderBy('timestamp', descending: true)
         .snapshots()
@@ -132,7 +141,12 @@ class NotificationService {
                 (doc) => {
                   'id': doc.id,
                   'title': doc['title'] ?? 'No Title',
-                  'body': doc['body'] ?? 'No Body',
+                  'message': doc['message'] ?? doc['body'] ?? 'No Message',
+                  'phoneNumber': doc['phoneNumber'] ?? '',
+                  'orderId': doc['orderId'] ?? '',
+                  'type': doc['type'] ?? 'general',
+                  'userId': doc['userId'] ?? '',
+                  'read': doc['read'] ?? false,
                   'timestamp':
                       (doc['timestamp'] as Timestamp?)?.toDate() ??
                       DateTime.now(),
@@ -141,8 +155,43 @@ class NotificationService {
               .toList(),
         );
   }
+  // DELETE NOTIFICATION
+Future<void> deleteNotification(String notificationId) async {
+  final User? currentUser = _auth.currentUser;
+  if (currentUser == null) return;
+
+  await _firestore
+      .collection('users')
+      .doc(currentUser.uid)
+      .collection('notifications')
+      .doc(notificationId)
+      .delete();
+
+  // Decrement unread count if it was unread
+  await _firestore.collection('users').doc(currentUser.uid).update({
+    'unreadNotifications': FieldValue.increment(-1),
+  });
 }
 
+// MARK AS READ
+Future<void> markNotificationAsRead(String notificationId) async {
+  final User? currentUser = _auth.currentUser;
+  if (currentUser == null) return;
+
+  await _firestore
+      .collection('users')
+      .doc(currentUser.uid)
+      .collection('notifications')
+      .doc(notificationId)
+      .update({'read': true});
+
+  // Decrement unread count
+  await _firestore.collection('users').doc(currentUser.uid).update({
+    'unreadNotifications': FieldValue.increment(-1),
+  });
+}
+  }
+  
 // Background message handler (unchanged)
 Future<void> _firebaseMessagingBackgroundHandler(RemoteMessage message) async {
   debugPrint('Handling background message: ${message.notification?.title}');
