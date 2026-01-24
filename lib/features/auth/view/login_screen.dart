@@ -1,5 +1,7 @@
 import 'package:aaila/config/app_colors.dart';
 import 'package:aaila/core/widgets/custom_button.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -173,8 +175,8 @@ class LoginBottomSheet extends ConsumerWidget {
                   child: CupertinoButton(
                     padding: EdgeInsets.zero,
                     onPressed: () {
-                      Navigator.pop(context);
                       _handleGoogleLogin(context, ref);
+                      Navigator.pop(context);
                     },
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -234,10 +236,16 @@ class LoginBottomSheet extends ConsumerWidget {
 
   void _handleGoogleLogin(BuildContext context, WidgetRef ref) async {
     final userCred = await ref.read(authServiceProvider).signInWithGoogle();
+      //  ref.read(authServiceProvider).saveUserToFirestore(FirebaseAuth.instance.currentUser!);
+
     if (userCred != null) {
-      Navigator.pop(context);
+       await ref.read(authServiceProvider).saveUserToFirestore(FirebaseAuth.instance.currentUser!);
+
+      // Navigator.pop(context)
     } else {
       print("❌ Google login failed");
+       await ref.read(authServiceProvider).saveUserToFirestore(FirebaseAuth.instance.currentUser!);
+      
     }
   }
 }

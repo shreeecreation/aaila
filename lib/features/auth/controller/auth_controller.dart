@@ -1,4 +1,7 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
@@ -36,14 +39,31 @@ class AuthService {
       await FirebaseAuth.instance.signInWithCredential(credential).then((
         value,
       ) {
-        print('Google sign-in successful: ${value.user?.email}');
         return value;
       });
+      saveUserToFirestore(FirebaseAuth.instance.currentUser!);
     } catch (e) {
       print('Google sign-in failed: $e');
       return null;
     }
   }
+Future<void> saveUserToFirestore(User user) async {
+  final usersRef = FirebaseFirestore.instance.collection('users');
+
+  final fcmToken = await FirebaseMessaging.instance.getToken();
+
+  await usersRef.doc(user.uid).set({
+    'uid': user.uid,
+    'email': user.email,
+    'name': user.displayName,
+    'photoUrl': user.photoURL,
+    'provider': 'google',
+    'updatedAt': FieldValue.serverTimestamp(),
+
+    if (fcmToken != null)
+      'tokens': FieldValue.arrayUnion([fcmToken]),
+  }, SetOptions(merge: true));
+}
 
   // 📱 Phone Sign-In: Send OTP
   Future<void> signInWithPhoneNumber(String phoneNumber) async {
